@@ -10,7 +10,7 @@
     "https://www.davincideluxe.it/trucks",
     "https://www.aesoftech.eu/trucks"
   ],
-  "brand_count": 105,
+  "brand_count": 82,
   "ecu_count": 452,
   "byBrand": {
     "AEBI SCHMIDT": [
@@ -22,9 +22,6 @@
     "AGRALE": [
       "EDC7UC3",
       "EDC7UC31-14"
-    ],
-    "AHWI": [
-      "EDC7UC31-12"
     ],
     "ATLAS": [
       "ACM2.1",
@@ -40,7 +37,6 @@
       "ACM"
     ],
     "CASE IH": [
-      "CM570",
       "CM850",
       "DCU15",
       "DCU17PC43",
@@ -60,7 +56,6 @@
       "MS6.1",
       "MS6.2",
       "MS6.3",
-      "MS6.4",
       "SH7059"
     ],
     "CATERPILLAR": [
@@ -82,18 +77,13 @@
       "L11",
       "L12",
       "L14",
-      "L16",
       "L21",
       "L23",
-      "L9 - L11 - L12",
       "MD1CE101",
-      "MPC-ST10",
       "MR2",
-      "PLD"
+      "PHOENIX"
     ],
     "NEW HOLLAND": [
-      "CM570",
-      "CM850",
       "DCU15",
       "DCU17PC43",
       "EDC16C39",
@@ -112,12 +102,9 @@
       "MS6.1",
       "MS6.2",
       "MS6.3",
-      "MS6.4",
-      "SH7059"
+      "MS6.4"
     ],
     "STEYR": [
-      "CM570",
-      "CM850",
       "DCU15",
       "DCU17PC43",
       "EDC16C39",
@@ -135,13 +122,9 @@
       "MD1CS069",
       "MS6.1",
       "MS6.2",
-      "MS6.3",
-      "MS6.4",
-      "SH7059"
+      "MS6.3"
     ],
     "FPT INDUSTRIAL": [
-      "CM570",
-      "CM850",
       "DCU15",
       "DCU17PC43",
       "EDC16C39",
@@ -159,12 +142,7 @@
       "MD1CS069",
       "MS6.1",
       "MS6.2",
-      "MS6.3",
-      "MS6.4",
-      "SH7059"
-    ],
-    "CHALLENGER MT700": [
-      "EDC17CV44"
+      "MS6.3"
     ],
     "COBUS": [
       "ACM2.1"
@@ -174,37 +152,19 @@
       "CM850",
       "CM871"
     ],
-    "DAF CF65": [
-      "EDC7C1"
-    ],
-    "DAF CF75": [
-      "DMCI"
-    ],
-    "DAF CF85": [
-      "DMCI"
-    ],
-    "DAF XF105": [
-      "DMCI"
-    ],
-    "DAF XF95": [
-      "MS6.2"
-    ],
     "DAF": [
       "CM2150",
       "CM2150E",
       "CM2350",
       "CM2350A",
       "CM850",
-      "CMXX",
       "DCM1",
       "DCU15",
       "DMCI",
       "EDC16C39",
-      "EDC17C1",
       "EDC17CV01",
       "EDC7",
       "EDC7C1",
-      "EDC7C3",
       "EDC7C32",
       "ETC3",
       "MS6.2",
@@ -213,12 +173,9 @@
     "DETROIT": [
       "CPC",
       "DDEC10",
-      "DDEC6",
-      "MCM2.1"
+      "DDEC6"
     ],
     "DEUTZ": [
-      "EDC16U40",
-      "EDC16UC40",
       "EDC17C53",
       "EDC17CV52",
       "EDC17CV56"
@@ -252,12 +209,8 @@
       "SID902",
       "SID90XX"
     ],
-    "FENDT 930": [
-      "EDC17CV52"
-    ],
     "FENDT": [
       "EDC17CV41",
-      "EDC17CV44",
       "EDC17CV52",
       "EDC17CV56",
       "EDC7",
@@ -277,16 +230,6 @@
       "BED434",
       "EDC17CV52"
     ],
-    "HURLIMANN": [
-      "EDC17C53"
-    ],
-    "INTERNATIONAL": [
-      "CM871",
-      "EDC17CV42",
-      "EDC7C32",
-      "SID903",
-      "SID904"
-    ],
     "ISUZU": [
       "EDC17C09",
       "EDC17C81",
@@ -296,9 +239,13 @@
       "SH7055",
       "SH7058-SH72544"
     ],
+    "INTERNATIONAL": [
+      "EDC17CV42",
+      "EDC7C32",
+      "SID903",
+      "SID904"
+    ],
     "IVECO": [
-      "CM570",
-      "CM850",
       "DCU15",
       "DCU17PC43",
       "EDC16C39",
@@ -316,12 +263,7 @@
       "MD1CS069",
       "MS6.1",
       "MS6.2",
-      "MS6.3",
-      "MS6.4",
-      "SH7059"
-    ],
-    "IVECO EUROCARGO": [
-      "EDC7C1"
+      "MS6.3"
     ],
     "JCB": [
       "CM850",
@@ -342,7 +284,6 @@
       "L23",
       "L32",
       "L33",
-      "L4",
       "MPC-ST10",
       "PHOENIX"
     ],
@@ -382,8 +323,7 @@
     "MACK": [
       "EDC17CV41",
       "EMS2",
-      "EMS2.2",
-      "MS6.2"
+      "EMS2.2"
     ],
     "MAN TRUCKS": [
       "EDC17C32",
@@ -402,8 +342,7 @@
     "MASSEY FERGUSON": [
       "DCM3.7",
       "EDC17CV41",
-      "EDC17CV44",
-      "EDC7UC31"
+      "EDC17CV44"
     ],
     "MERCEDES-BENZ TRUCKS": [
       "ACM",
@@ -411,12 +350,10 @@
       "ACM2.1",
       "CPC",
       "EDC17CV41",
-      "EDC17CV52",
       "HDEP",
       "MCM",
       "MCM2",
       "MCM2.1",
-      "MCM2.1 D3",
       "MEB",
       "MR2",
       "MS5",
@@ -444,18 +381,6 @@
     "MACDON": [
       "CM850"
     ],
-    "MACK CH": [
-      "MS6.2"
-    ],
-    "MACK D12": [
-      "EMS2.2"
-    ],
-    "MACK GRANITE MP8": [
-      "EMS2"
-    ],
-    "MACK TRIDENT": [
-      "EMS2.2"
-    ],
     "MANITOU": [
       "ACM",
       "ACM2.1",
@@ -479,17 +404,10 @@
     "UD TRUCKS": [
       "CM3230",
       "CM850",
-      "EDC7UC31",
       "EMS2.2"
     ],
     "NAVISTAR": [
       "SID904"
-    ],
-    "PERKINS": [
-      "EDC17C49"
-    ],
-    "PETERBILT": [
-      "CM871"
     ],
     "QMATEC": [
       "EDC17CV52"
@@ -501,7 +419,6 @@
       "EDC16C41",
       "EDC17CV41",
       "EMS2",
-      "EMS2.0",
       "EMS2.1",
       "EMS2.2",
       "EMS2.3",
@@ -516,7 +433,6 @@
       "EDC17C53"
     ],
     "SCANIA": [
-      "EDC S6",
       "EDC17CV41",
       "EDC7C32",
       "EMS",
@@ -525,23 +441,10 @@
       "EMS S7",
       "EMS S8",
       "EMS6",
-      "EMS7",
       "EMS8-EMD1",
       "L32",
       "MS5",
       "MS6.2"
-    ],
-    "SCANIA R400": [
-      "EMS S6"
-    ],
-    "SCANIA R500": [
-      "EMS S6"
-    ],
-    "SCANIA R560": [
-      "EMS S6"
-    ],
-    "SCANIA R580": [
-      "EMS S8"
     ],
     "SETRA": [
       "PLD"
@@ -567,8 +470,7 @@
       "ACM",
       "ATK-EM-EU6",
       "EDC17CV41",
-      "EDC7",
-      "EDC7C1-C2",
+      "EDC7C1",
       "EDC7UC31",
       "EMS",
       "EMS2",
@@ -580,33 +482,6 @@
       "L21",
       "MS2",
       "PLD"
-    ],
-    "VALTRA A83-SERIES": [
-      "EDC7UC31"
-    ],
-    "VALTRA A83": [
-      "EDC7UC31"
-    ],
-    "VALTRA A93": [
-      "EDC17CV44"
-    ],
-    "VALTRA N111": [
-      "EDC7UC31"
-    ],
-    "VALTRA N123": [
-      "EDC17CV44"
-    ],
-    "VALTRA P191": [
-      "EDC7UC31"
-    ],
-    "VALTRA T151": [
-      "EDC7UC31"
-    ],
-    "VALTRA T194": [
-      "EDC17CV41"
-    ],
-    "VALTRA T213": [
-      "EDC17CV44"
     ],
     "VERMEER": [
       "EDC7UC31"
@@ -620,15 +495,10 @@
       "EDC16",
       "EDC17C46",
       "EDC17CV41",
-      "EDC7C32",
-      "MCM"
+      "EDC7C32"
     ],
     "YANMAR": [
-      "EDC16C1",
       "EDC17CV54"
-    ],
-    "YTO MOTOR": [
-      "EDC17CV43"
     ],
     "ZETOR": [
       "EDC17CV52"
