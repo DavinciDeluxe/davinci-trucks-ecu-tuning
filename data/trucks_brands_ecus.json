@@ -20,6 +20,7 @@
       "EDC17CV44"
     ],
     "AGRALE": [
+      "CM2150E",
       "EDC7UC3",
       "EDC7UC31-14"
     ],
@@ -40,6 +41,7 @@
       "CM850",
       "DCU15",
       "DCU17PC43",
+      "DENSO",
       "EDC16C39",
       "EDC17C49",
       "EDC17CP52",
@@ -79,6 +81,7 @@
       "L14",
       "L21",
       "L23",
+      "MCM2.1",
       "MD1CE101",
       "MR2",
       "PHOENIX"
@@ -148,7 +151,9 @@
       "ACM2.1"
     ],
     "CUMMINS": [
+      "CM2200",
       "CM2250",
+      "CM2350B",
       "CM850",
       "CM871"
     ],
@@ -202,6 +207,8 @@
     ],
     "FORD TRUCKS": [
       "CM2150",
+      "CM2150E",
+      "CM2220C",
       "EDC17CV41",
       "EDC7",
       "EDC7UC31",
@@ -223,6 +230,9 @@
       "MCM2",
       "MCM2.1"
     ],
+    "HINO": [
+      "DENSO"
+    ],
     "HIDROMEK": [
       "MD1CS003"
     ],
@@ -230,7 +240,12 @@
       "BED434",
       "EDC17CV52"
     ],
+    "IRISBUS": [
+      "EDC7C1"
+    ],
     "ISUZU": [
+      "DENSO",
+      "DMCI",
       "EDC17C09",
       "EDC17C81",
       "EDC17C83",
@@ -274,6 +289,9 @@
       "EDC17CV44",
       "MCM2.1"
     ],
+    "JMC": [
+      "CM2220C"
+    ],
     "JOHN DEERE": [
       "L11",
       "L12",
@@ -305,7 +323,8 @@
       "EDC17C01"
     ],
     "KOBELCO": [
-      "EDC17CV54"
+      "EDC17CV54",
+      "EDC7C1"
     ],
     "KOMATSU": [
       "EDC17CV54"
@@ -314,6 +333,7 @@
       "EDC17CV52"
     ],
     "KUBOTA": [
+      "DENSO",
       "EDC17CV45",
       "SH7058"
     ],
@@ -395,6 +415,9 @@
       "SID9",
       "SID904"
     ],
+    "MECALAC": [
+      "EDC17CV52"
+    ],
     "MERLO": [
       "EDC17CV52"
     ],
@@ -408,6 +431,12 @@
     ],
     "NAVISTAR": [
       "SID904"
+    ],
+    "PACCAR": [
+      "ETC3"
+    ],
+    "PETERBILT": [
+      "ETC3"
     ],
     "QMATEC": [
       "EDC17CV52"
@@ -425,6 +454,9 @@
       "EMS2.4",
       "MS6.2",
       "MS6.3"
+    ],
+    "ROPA": [
+      "MCM2.1"
     ],
     "ROTTNE": [
       "L12"
@@ -487,7 +519,7 @@
       "EDC7UC31"
     ],
     "VOITH": [
-      "VOITH"
+      "VOITH TCU"
     ],
     "VOLKSWAGEN TRUCKS": [
       "CM2150E",
