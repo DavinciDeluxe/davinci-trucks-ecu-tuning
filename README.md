@@ -1,12 +1,12 @@
-# DaVinci Deluxe Cloud Edition Trucks (v1.0.45) — 24V Heavy-Duty, Agriculture & Construction ECU Tuning
+# DaVinci Deluxe Cloud Edition Trucks (v1.0.46) — 24V Heavy-Duty, Agriculture & Construction ECU Tuning
 
 [![Trucks .fr](https://img.shields.io/badge/Trucks_Platform-davincideluxe.fr%2Ftrucks-ff8c00?style=for-the-badge)](https://www.davincideluxe.fr/trucks)
 [![Trucks .org](https://img.shields.io/badge/.ORG-davincideluxe.org%2Ftrucks-14ea63?style=for-the-badge)](https://www.davincideluxe.org/trucks)
 [![Trucks .app](https://img.shields.io/badge/.APP-davincideluxe.app%2Ftrucks-ff007f?style=for-the-badge)](https://www.davincideluxe.app/trucks)
 
-**DaVinci Deluxe Cloud Edition Trucks** is our dedicated **24V commercial vehicle, agricultural tractor, forestry, and construction machinery ECU calibration engine** (82 brands · 452+ ECU models), running natively on **Windows, macOS, Linux, Android, iPad, iPhone, and Web Cloud**.
+**DaVinci Deluxe Cloud Edition Trucks** is our dedicated **24V commercial vehicle, agricultural tractor, forestry, and construction machinery ECU calibration engine** (106 brands · 452+ ECU models), running natively on **Windows, macOS, Linux, Android, iPad, iPhone, and Web Cloud**.
 
-## 🚛 Live Brand & ECU Coverage (82 Brands · 452+ ECU Types)
+## 🚛 Live Brand & ECU Coverage (106 Brands · 452+ ECU Types)
 
 | Heavy-Duty / Agri Brand | ECU Models | Sample Supported ECUs |
 | :--- | :---: | :--- |
